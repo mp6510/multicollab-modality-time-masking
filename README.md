@@ -17,10 +17,11 @@
 │   ├── Y_4500milli_40dim_3strat_confusion.tsv
 │   ├── Y_4500milli_40dim_4strat_confusion.tsv
 │   ├── Y_4500milli_embedding.tsv
+│   ├── participant_info.tsv
 ├── models/  
-│   ├── empty  
+│   ├── README.md  
 ├── results/  
-│   ├── empty 
+│   ├── README.md 
 ├── mask_freezing_1DCNN.py
 ├── test_runner.py
 ├── test_models.py
